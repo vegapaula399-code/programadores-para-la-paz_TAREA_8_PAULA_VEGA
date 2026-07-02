@@ -1,0 +1,16 @@
+**¿Qué información muestra cada comando?**
+
+Cada comando muestra un tipo diferente de información del sistema. Por ejemplo:
+
+* `uname -a`: muestra información del sistema operativo y del kernel.
+* `hostname`: muestra el nombre del equipo o servidor.
+* `whoami`: muestra el usuario que está ejecutando la sesión.
+* `pwd`: muestra el directorio actual.
+* `df -h`: muestra el espacio disponible y utilizado en los discos.
+* `free -h`: muestra el uso de la memoria RAM y la memoria de intercambio (swap).
+* `uptime`: muestra el tiempo que el sistema ha estado encendido y la carga del servidor.
+
+**¿Por qué es útil conocer información del sistema cuando se administra un servidor?**
+
+Conocer la información del sistema permite verificar el estado del servidor, supervisar el uso de recursos como memoria y almacenamiento, identificar problemas de rendimiento, planificar mantenimientos y asegurar que el sistema funcione correctamente. Esta información es fundamental para tomar decisiones de administración y solucionar fallos de manera rápida y eficiente.
+

@@ -1,0 +1,13 @@
+**Cinco prácticas de seguridad para una plataforma digital comunitaria**
+
+1. **No exponer datos personales:** Evitar compartir información personal de los usuarios, como direcciones, números de teléfono o documentos de identidad, sin autorización.
+
+2. **Proteger las credenciales:** Utilizar contraseñas seguras, únicas y cambiarlas periódicamente. No compartir usuarios ni contraseñas con otras personas.
+
+3. **Usar conexiones seguras:** Acceder a la plataforma mediante conexiones cifradas (HTTPS) y evitar redes Wi-Fi públicas para realizar operaciones sensibles.
+
+4. **Registrar los accesos:** Mantener un registro de los inicios de sesión y de las actividades realizadas para detectar accesos no autorizados o comportamientos sospechosos.
+
+5. **Limitar el acceso a información sensible:** Asignar permisos según el rol de cada usuario, permitiendo que solo las personas autorizadas puedan consultar o modificar información confidencial.
+
+
